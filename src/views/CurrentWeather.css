@@ -1,0 +1,69 @@
+.current-weather h1 {
+  margin-bottom: 0.25rem;
+}
+
+.current-weather-location {
+  margin-bottom: 1rem;
+}
+
+.current-weather-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.current-weather-hero {
+  grid-column: 1 / -1;
+}
+
+.current-weather-main {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+}
+
+.current-weather-temp {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.current-weather-feels {
+  font-size: 0.9375rem;
+  color: var(--text-secondary);
+}
+
+.current-weather-desc {
+  width: 100%;
+  margin: 0;
+  color: var(--text-secondary);
+}
+
+.current-weather-icon {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+}
+
+.current-weather-loading,
+.current-weather-error {
+  padding: 2rem;
+  text-align: center;
+}
+.current-weather-error-title {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+.current-weather-error-desc {
+  color: var(--text-secondary);
+  font-size: 0.9375rem;
+  margin-bottom: 1rem;
+  max-width: 360px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.current-weather-error a {
+  display: inline-block;
+  margin-top: 0.5rem;
+}

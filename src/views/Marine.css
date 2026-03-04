@@ -1,0 +1,33 @@
+.marine-view h1 {
+  margin-bottom: 0.25rem;
+}
+
+.marine-coords {
+  margin-bottom: 1rem;
+}
+
+.marine-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.marine-use-location {
+  margin-top: 0.75rem;
+}
+
+.marine-loading,
+.marine-error {
+  padding: 2rem;
+  text-align: center;
+}
+
+.marine-upgrade {
+  margin-top: 0.75rem;
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+.marine-upgrade a {
+  display: inline-block;
+  margin-left: 0.35rem;
+}

@@ -1,0 +1,15 @@
+.error-boundary {
+  padding: 2rem;
+  margin: 1rem 0;
+  text-align: center;
+}
+
+.error-boundary h2 {
+  margin-bottom: 0.5rem;
+}
+
+.error-boundary-message {
+  color: var(--text-secondary);
+  margin-bottom: 1rem;
+  font-size: 0.9375rem;
+}

@@ -1,0 +1,71 @@
+.historical-view h1 {
+  margin-bottom: 0.25rem;
+}
+
+.historical-location,
+.historical-date {
+  margin-bottom: 0.25rem;
+}
+
+.historical-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.historical-hero {
+  grid-column: 1 / -1;
+}
+
+.historical-temps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.historical-max,
+.historical-min,
+.historical-avg {
+  font-size: 1rem;
+}
+.historical-max { font-weight: 600; }
+.historical-min,
+.historical-avg {
+  color: var(--text-secondary);
+}
+
+.historical-hourly-card {
+  grid-column: 1 / -1;
+}
+
+.historical-hourly-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.historical-hourly-list li {
+  padding: 0.25rem 0;
+  border-bottom: 1px solid var(--glass-border);
+}
+.historical-hourly-list li:last-child {
+  border-bottom: none;
+}
+
+.historical-loading,
+.historical-error {
+  padding: 2rem;
+  text-align: center;
+}
+
+.historical-upgrade {
+  margin-top: 0.75rem;
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+.historical-upgrade a {
+  display: inline-block;
+  margin-left: 0.35rem;
+}
